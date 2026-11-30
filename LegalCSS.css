@@ -1,0 +1,44 @@
+body {
+    background-color: rgb(15, 23, 42);
+    color: rgb(248, 250, 252);
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: rgb(56, 189, 248);
+    text-align: center;
+    text-decoration: underline;
+}
+
+h2 {
+    color: rgb(125, 211, 252);
+    text-align: center;
+}
+
+p {
+    color: rgb(248, 250, 252);
+    text-align: center;
+}
+
+li {
+    color: rgb(248, 250, 252);
+    text-align: center;
+    list-style-position: inside;
+    padding: 0;
+}
+
+ol {
+    color: rgb(56, 189, 248);
+    text-align: center;
+}
+
+
+
+.fixDisImmage {
+  width: 25%;
+  height: auto;
+  display: block;
+  border: 4px solid #3D518A;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
